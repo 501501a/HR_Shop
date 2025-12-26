@@ -1,0 +1,66 @@
+.menuContainer {
+    position: fixed;
+    top: -100%;
+    /* 평소에는 화면 위에 숨김 */
+
+    /* 1. 박스를 가로 중앙으로 정렬하는 핵심 코드 */
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 70%;
+    height: auto;
+    background-color: #F13E00;
+    /* 오렌지색 */
+    z-index: 900;
+    transition: top 0.4s ease-in-out;
+    /* 내려오는 애니메이션 */
+    color: black;
+    font-weight: 800;
+
+}
+
+.open {
+    top: 40px;
+    /* 헤더 높이만큼 아래로 내려옴 */
+}
+
+.content {
+    padding: 20px 30px;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.section h3 {
+    font-size: 22px;
+    margin: 20px 0 10px;
+}
+
+.section ul,
+.bottomLinks ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.section li,
+.bottomLinks li,
+.bottomLinks p {
+    font-size: 14px;
+    padding: 8px 0;
+    border-bottom: 1px solid black;
+    /* 구분선 */
+    cursor: pointer;
+}
+
+.bottomLinks p {
+    font-size: 22px;
+    margin-top: 20px;
+    border-bottom: none;
+}
+
+.searchBar {
+    background-color: black;
+    color: #666;
+    padding: 15px 30px;
+    font-size: 18px;
+}

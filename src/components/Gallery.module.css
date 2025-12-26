@@ -1,0 +1,33 @@
+.gallery {
+    background-color: #F13E00;
+    min-height: 100vh;
+    padding: 16px;
+    padding: 60px 16px;
+    /* 헤더/푸터 여백 고려 */
+    column-count: 2;
+    column-gap: 16px;
+    overflow: hidden;
+    /* 이미지가 화면 밖으로 살짝 나갈 때 스크롤바 방지 */
+
+}
+
+.card {
+    width: 100%;
+    display: inline-block;
+    margin-bottom: 16px;
+    break-inside: avoid;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+
+/* PC 버전 대응 */
+@media (min-width: 768px) {
+    .gallery {
+        column-count: 3;
+        padding: 60px 100px;
+    }
+}

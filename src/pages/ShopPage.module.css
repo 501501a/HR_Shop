@@ -1,0 +1,77 @@
+.container {
+    /* 1. 최상단 여백: 헤더(40px)보다 훨씬 여유 있게 설정 (예: 120px) */
+    padding-top: 120px;
+    padding-bottom: 50px;
+    /* 하단 푸터와의 간격 */
+}
+
+.productRow {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    /* 1. 세로 스크롤 절대 금지 */
+    scroll-snap-type: x mandatory;
+    cursor: grab;
+    /* 마우스를 올렸을 때 잡는 모양 */
+    border-bottom: 1px solid #111;
+    /* 선명한 흰색 대신 어두운 선으로 변경 */
+
+    /* 2. 스크롤바 숨기기 (크롬, 사파리, 오페라) */
+    -ms-overflow-style: none;
+    /* 인터넷 익스플로러 */
+    scrollbar-width: none;
+    /* 파이어폭스 */
+}
+
+/* 크롬, 사파리용 스크롤바 제거 */
+.productRow::-webkit-scrollbar {
+    display: none;
+}
+
+
+.productRow:active {
+    cursor: grabbing;
+    /* 드래그 중일 때 모양 */
+}
+
+
+/* 처음 페이지 로드 시 슥- 움직이는 애니메이션 */
+.imageCol {
+    flex: 0 0 33.33vw;
+    height: 350px;
+    scroll-snap-align: start;
+    animation: peek 1.5s ease-in-out;
+    /* 진입 애니메이션 */
+}
+
+@keyframes peek {
+    0% {
+        transform: translateX(0);
+    }
+
+    30% {
+        transform: translateX(-30px);
+    }
+
+    /* 살짝 왼쪽을 보여줌 */
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.infoCol {
+    flex: 0 0 33.33vw;
+    height: 350px;
+    scroll-snap-align: start;
+    padding: 30px;
+    background-color: white;
+    z-index: 10;
+}
+
+.imageCol img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+    /* 이미지 드래그 방지하여 스크롤 방해 금지 */
+}

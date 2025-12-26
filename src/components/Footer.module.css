@@ -1,0 +1,41 @@
+.footer {
+    /* 1. 화면 하단 고정 */
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    /* 2. 디자인 및 레이어 순위 */
+    background-color: transparent;
+
+    overflow: hidden;
+    padding: 10px 0;
+    /* 높이가 너무 높지 않게 조정 */
+    z-index: 1000;
+    /* 헤더와 마찬가지로 이미지보다 위에 오도록 */
+}
+
+.marquee {
+    display: flex;
+    white-space: nowrap;
+    animation: scroll 20s linear infinite;
+}
+
+.marquee span {
+    font-size: 18px;
+    /* 화면 하단 고정형은 너무 크지 않은 게 예쁩니다 */
+    font-weight: 800;
+    text-transform: uppercase;
+    padding-right: 50px;
+    color: black;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}

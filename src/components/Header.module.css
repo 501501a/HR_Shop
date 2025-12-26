@@ -1,0 +1,41 @@
+/* 기본 검정 헤더 */
+.header {
+    background-color: black;
+    height: 40px;
+    position: fixed;
+    top: 0;
+    width: 70%;
+    /* 기존에 설정한 사이즈 */
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+/* Shop 페이지용 주황색 헤더 클래스 */
+.header.orange {
+    background-color: #F13E00;
+}
+
+/* 주황 배경일 때 글자색 검정으로 변경 */
+.orange .logo,
+.orange .menu {
+    color: black;
+}
+
+.nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 16px;
+}
+
+.logo,
+.menu {
+    color: white;
+    text-decoration: none;
+    /* Link 태그 밑줄 제거 */
+    font-weight: 700;
+}
