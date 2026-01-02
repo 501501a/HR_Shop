@@ -31,7 +31,7 @@ function Header() {
                     )}
 
                     {/* 2. 로고 (클릭 시 홈으로) */}
-                    <Link to="/" className={styles.logo}>BOMMIE</Link>
+                    <Link to="/" className={styles.logo}><img src="/img/web_logo_white.svg" alt="bonnie" className={styles.logoImg} /></Link>
 
                     {/* 3. 오른쪽 메뉴 (INFO 혹은 MENU) */}
                     {isShopPage ? (

@@ -15,23 +15,138 @@ function MainMenu({ isOpen, mode: incomingMode, onClose }) {
         <div className={`${styles.menuContainer} ${isOpen ? styles.open : ''}`}>
             <div className={styles.content}>
                 {displayMode === 'filter' ? (
-                    /* --- FILTER 버튼 클릭 시 나올 내용 --- */
                     <div className={styles.filterView}>
-                        <div className={styles.section}>
-                            <h3>SORT BY</h3>
-                            <ul>
-                                <li onClick={onClose}>NEWEST</li>
-                                <li onClick={onClose}>PRICE: LOW TO HIGH</li>
-                                <li onClick={onClose}>PRICE: HIGH TO LOW</li>
-                            </ul>
+                        <div className={styles.filterSection}>
+                            <h3 className={styles.filterTitle}>MAIN CHOICE</h3>
+                            <div className={styles.checkGroup}>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    SUN
+                                </label>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    OPTICAL
+                                </label>
+                            </div>
                         </div>
-                        <div className={styles.section}>
-                            <h3>COLOR</h3>
-                            <ul>
-                                <li onClick={onClose}>BLACK</li>
-                                <li onClick={onClose}>YELLOW</li>
-                                <li onClick={onClose}>SILVER</li>
-                            </ul>
+                        <div className={styles.filterSection}>
+                            <h3 className={styles.filterTitle}>MAIN CHOICE</h3>
+                            <div className={styles.checkGroup}>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    SUN
+                                </label>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    OPTICAL
+                                </label>
+                            </div>
+                            <div className={styles.checkGroup}>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    SUN
+                                </label>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    OPTICAL
+                                </label>
+                            </div>
+                            <div className={styles.checkGroup}>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    SUN
+                                </label>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    OPTICAL
+                                </label>
+                            </div>
+                        </div>
+                        <div className={styles.filterSection}>
+                            <h3 className={styles.filterTitle}>MAIN CHOICE</h3>
+                            <div className={styles.checkGroup}>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    SUN
+                                </label>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    OPTICAL
+                                </label>
+                            </div>
+                            <div className={styles.checkGroup}>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    SUN
+                                </label>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    OPTICAL
+                                </label>
+                            </div>
+                            <div className={styles.checkGroup}>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    SUN
+                                </label>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    OPTICAL
+                                </label>
+                            </div>
+                        </div>
+                        <div className={styles.filterSection}>
+                            <h3 className={styles.filterTitle}>MAIN CHOICE</h3>
+                            <div className={styles.checkGroup}>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    SUN
+                                </label>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    OPTICAL
+                                </label>
+                            </div>
+                            <div className={styles.checkGroup}>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    SUN
+                                </label>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    OPTICAL
+                                </label>
+                            </div>
+                            <div className={styles.checkGroup}>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    SUN
+                                </label>
+                                <label className={styles.checkItem}>
+                                    <input type="checkbox" />
+                                    <span className={styles.checkbox}></span>
+                                    OPTICAL
+                                </label>
+                            </div>
                         </div>
                     </div>
                 ) : (
@@ -63,15 +178,15 @@ function MainMenu({ isOpen, mode: incomingMode, onClose }) {
                         </div>
 
                         {/* 기타 메뉴 */}
-                        <div className={styles.bottomLinks}>
-                            <p>CART</p>
-                            <p>ACCOUNT</p>
+                        <div className={styles.section}>
+                            <h3>CART</h3>
+                            <h3>ACCOUNT</h3>
                             <ul>
                                 <li>LOGIN / LOGOUT</li>
                                 <li>WISHLIST</li>
                             </ul>
-                            <p>ARCHIVE</p>
-                            <p>ABOUT US</p>
+                            <h3>ARCHIVE</h3>
+                            <h3>ABOUT US</h3>
                             <ul>
                                 <li>VISIT US</li>
                                 <li>SUBSCRIBE</li>
